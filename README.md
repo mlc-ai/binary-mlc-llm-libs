@@ -93,3 +93,26 @@ For default configurations of metadata, we do not include that in the file name.
     </tr>
   </tbody>
 </table>
+
+## WebLLM model libraries
+
+The WebAssembly model libraries under `web-llm-models/` are distributed under
+the [Apache License 2.0](LICENSE). If you bundle a library with your app,
+include [LICENSE](LICENSE), [NOTICE](NOTICE) and
+[THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) in the distribution.
+If you modify a library, mark the changes as described in Section 4 of the license.
+
+Model weights, tokenizers and configuration files are distributed separately.
+Check the model repository for their license and attribution requirements.
+
+### Build sources
+
+The WebAssembly libraries include the TVM runtime and TVM FFI. The
+`v0_2_87` build also includes TVM TIRx. The table lists the source revisions
+for the original builds. Later additions to a directory may use different revisions.
+
+| Libraries | MLC LLM | TVM |
+| --- | --- | --- |
+| [v0_2_84](https://github.com/mlc-ai/binary-mlc-llm-libs/pull/165) | [2008fe8](https://github.com/mlc-ai/mlc-llm/commit/2008fe8343e1f40ef89ee57b9287aebcf1b86c98) | [bc1a904](https://github.com/apache/tvm/commit/bc1a904ec1ad89454ee6577d66cde1268b8f6bc8) |
+| [v0_2_86](web-llm-models/v0_2_86/build-manifest.json) | [42fa855](https://github.com/akaashrp/mlc-llm/commit/42fa855891fcb5825bf0911047d7c91e8234abd1) | [be03dc9](https://github.com/akaashrp/tvm/commit/be03dc94b001269b88ae010d2ac352256be55579) |
+| [v0_2_87](https://github.com/mlc-ai/binary-mlc-llm-libs/pull/168) | [44fd06d](https://github.com/mlc-ai/mlc-llm/commit/44fd06d04f22c87820e205b0f2b2e5e6a1f6ca85) | [e345029](https://github.com/apache/tvm/commit/e345029cedf0be76a087fcad9c89a97bed4f7204) |
